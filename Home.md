@@ -29,7 +29,29 @@ Data Params
 
 Success Response:
 
-<What should the status code be on success and is there any returned data? This is useful when people need to to know what their callbacks should expect!>
+1. GET command:
+SELECT * from customer_list;
+1, Vijay, Adapala, va@gmail.com, adapala, 999-999-9999, 999 First St.
+2, Terence, Terence, terence@terence.com, terence, 777-777-7777, 777 Third St.
+3, Ilknur, Ilknur, ilknur@ilknur.com, ilknur, 555-555-5555, 555 Fifth St.
+4, Hinkmond, Wong, hinkmond@wong.com, hinkmond, 333-333-3333, 333 Ninth St.
+
+2. POST (SET) command success response:
+HTTP/1.1 200 
+Content-Type: application/json;charset=UTF-8
+Content-Length: 15
+Date: Fri, 21 Aug 2020 23:33:13 GMT
+
+
+Failure Responses:
+
+1. Connection Failure(One of the scenarios could be when Jetty not running):
+curl: (7) Failed to connect to ec2-52-88-192-213.us-west-2.compute.amazonaws.com port 8080: Connection refused
+
+2. No response because of command error (spring-proj-template should not be part of the command):
+(base) admins-MBP-2:~ vijayadapala$ curl http://localhost:8080/spring-proj-template/printAllCustomers
+{"timestamp":"2020-08-21T23:25:52.409+0000","status":404,"error":"Not Found","message":"No message available","path":"/spring-proj-template/printAllCustomers"}
+
 
 Code: 200 
 Content: { id : 12 }
@@ -43,9 +65,10 @@ OR
 
 Code: 422 UNPROCESSABLE ENTRY 
 Content: { error : "Email Invalid" }
-Sample Call:
 
-<Just a sample call to your endpoint in a runnable format ($.ajax call or a curl request) - this makes life easier and more predictable.>
+Sample Call:
+curl -i -H "Accept: application/json" -H "Content-Type:application/json" -X POST --data "{\"firstName\": \"Hinkmond\", \"lastName\": \"Wong\", \"email\": \"hinkmond@wong.com\", \"usrName\": \"hinkmond\", \"phoneNo\": \"333-333-3333\", \"address\": \"333 Ninth St.\"}" "http://localhost:8080/addCustomer"
+
 
 Notes:
 

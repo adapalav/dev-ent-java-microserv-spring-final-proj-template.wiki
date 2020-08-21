@@ -1,4 +1,4 @@
-Add New Customer to Database
+Add New Customer to Restaurant Database 
 
 /addCustomer - Add single customer
 

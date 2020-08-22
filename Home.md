@@ -2,27 +2,26 @@ Add New Customer to Restaurant Database
 
 /addCustomer - Add single customer
 
-URL / Path:
-src/main/java/com/adapalav/finalproj/JDBCController.java
-
 Method:      POST
 
-URL Params
+URL / Path:
 http://localhost:8080/addCustomer
 http://ec2-52-88-192-213.us-west-2.compute.amazonaws.com:8080/spring-proj-template/addCustomer
 
-Required:
+
+URL Params
+
+  Required:
 first_name
 last_name
 email_id
 user_name
 phone_no
 
-Optional:
+  Optional:
 addr
 
 Data Params
-
 Headers:
 KEY             VALUE
 Accept          application/json

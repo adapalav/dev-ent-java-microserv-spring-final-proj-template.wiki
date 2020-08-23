@@ -22,7 +22,7 @@ Success Response:
 GET command success response: http://localhost:8080/printAllMenuItems
 
 SELECT * from menu_list;
-SELECT * from menu_list;
+
 1, Aloo Palak, Lunch, Rice served on side; spinach and potatoes with spices, 7.99
 2, Coffee, Drink, Fresh brewed coffee, 1.29
 3, Halwa, Dessert, Desert made of floor, jaggery and sugar, 3.49

@@ -21,7 +21,18 @@ Success Response:
 
 GET command success response: http://localhost:8080/printAllMenuItems
 
-SELECT * from customer_list; 1, Vijay, Adapala, va@gmail.com, adapala, 999-999-9999, 999 First St. 2, Terence, Terence, terence@terence.com, terence, 777-777-7777, 777 Third St. 3, Ilknur, Ilknur, ilknur@ilknur.com, ilknur, 555-555-5555, 555 Fifth St. 8, Hinkmond, Wong, hinkmond@wong.com, hinkmond, 333-333-3333, 333 Ninth St.
+SELECT * from menu_list;
+SELECT * from menu_list;
+1, Aloo Palak, Lunch, Rice served on side; spinach and potatoes with spices, 7.99
+2, Coffee, Drink, Fresh brewed coffee, 1.29
+3, Halwa, Dessert, Desert made of floor, jaggery and sugar, 3.49
+4, Veg Biryani, Lunch, Rice with veg and spices, 10.99
+5, Gulab Jamun, Desert, Desert made of floor and sugar, 2.99
+6, Lassi, Drink, Juice made of yogurt, water and sugar, 2.99
+7, Chicken Manchuria, Apitizer, Chicken with onions and spices, 8.99
+8, Ras Malai, Desert, Desert made of floor, condensed milk and sugar, 3.99
+11, Pakoda, Apitizer, Apitizer made of floor, 5.99
+
 
 Failure Responses:
 
@@ -43,4 +54,7 @@ Code: 422 UNPROCESSABLE ENTRY Content: { error : "Email Invalid" }
 
 Sample Call: curl http://localhost:8080/printAllCustomers
 
-Notes: 21st August 2020
+Notes: 
+MySQL Query: SELECT * from menu_list;
+
+21st August 2020

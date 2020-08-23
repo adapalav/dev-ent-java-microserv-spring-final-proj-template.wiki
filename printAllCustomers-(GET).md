@@ -49,4 +49,7 @@ Sample Call:
 curl http://localhost:8080/printAllCustomers
 
 
-Notes: 21st August 2020
+Notes: 
+MySQL Query: SELECT * from customer_list;
+
+21st August 2020

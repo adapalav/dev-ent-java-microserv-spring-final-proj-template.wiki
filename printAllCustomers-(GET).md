@@ -1,6 +1,6 @@
 Show All Customers in Restaurant Database
 
-/printAllCustomers - Add single customer
+/printAllCustomers - Print all customers
 
 Method: GET
 

@@ -6,7 +6,9 @@ Show Lunch items only from Menu Items in Restaurant Database
 
 Method: GET
 
-URL / Path: http://localhost:8080/printMenuLunchItemsOnly http://ec2-52-88-192-213.us-west-2.compute.amazonaws.com:8080/spring-proj-template/printMenuLunchItemsOnly
+URL / Path: 
+/printMenuLunchItemsOnly 
+/spring-proj-template/printMenuLunchItemsOnly
 
 URL Params
 

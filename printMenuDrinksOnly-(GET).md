@@ -6,7 +6,9 @@ Show Drinks only from Menu Items in Restaurant Database
 
 Method: GET
 
-URL / Path: http://localhost:8080/printMenuDrinksOnly http://ec2-52-88-192-213.us-west-2.compute.amazonaws.com:8080/spring-proj-template/printMenuDrinksOnly
+URL / Path: 
+/printMenuDrinksOnly 
+/spring-proj-template/printMenuDrinksOnly
 
 URL Params
 

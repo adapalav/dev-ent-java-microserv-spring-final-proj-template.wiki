@@ -1,12 +1,12 @@
 Show All Customers in Restaurant Database
 
-/printAllCustomers - Print all customers
+http://localhost:8080/printAllCustomers - Print all customers
 
 Method: GET
 
 URL / Path: 
-http://localhost:8080/printAllCustomers 
-http://ec2-52-88-192-213.us-west-2.compute.amazonaws.com:8080/spring-proj-template/printAllCustomers
+/printAllCustomers 
+/spring-proj-template/printAllCustomers
 
 URL Params
 

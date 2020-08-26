@@ -1,12 +1,12 @@
 Add New Customer to Restaurant Database 
 
-/addCustomer - Add single customer
+http://localhost:8080/addCustomer - Add single customer
 
 Method:      POST
 
 URL / Path:
-http://localhost:8080/addCustomer
-http://ec2-52-88-192-213.us-west-2.compute.amazonaws.com:8080/spring-proj-template/addCustomer
+/addCustomer
+/spring-proj-template/addCustomer
 
 
 URL Params

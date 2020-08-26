@@ -6,8 +6,9 @@ Show All Menu Items in Restaurant Database
 
 Method: GET
 
-URL / Path: http://localhost:8080/printAllMenuItems 
- http://ec2-52-88-192-213.us-west-2.compute.amazonaws.com:8080/spring-proj-template/printAllMenuItems
+URL / Path: 
+/printAllMenuItems 
+/spring-proj-template/printAllMenuItems
 
 URL Params
 

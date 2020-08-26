@@ -6,7 +6,9 @@ Show Appetizers and Drinks from Menu Items in Restaurant Database
 
 Method: GET
 
-URL / Path: http://localhost:8080/printMenuApitizersAndDrinks http://ec2-52-88-192-213.us-west-2.compute.amazonaws.com:8080/spring-proj-template/printMenuApitizersAndDrinks
+URL / Path: 
+/printMenuApitizersAndDrinks 
+/spring-proj-template/printMenuApitizersAndDrinks
 
 URL Params
 

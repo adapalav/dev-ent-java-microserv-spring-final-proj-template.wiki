@@ -1,12 +1,12 @@
 Add New Menu Item to Restaurant Database
 
-/addMenuItem - Add single customer
+http://localhost:8080/addMenuItem - Add single customer
 
 Method: POST
 
 URL / Path: 
-http://localhost:8080/addMenuItem
-http://ec2-52-88-192-213.us-west-2.compute.amazonaws.com:8080/spring-proj-template/addMenuItem
+/addMenuItem
+/spring-proj-template/addMenuItem
 
 URL Params
 
